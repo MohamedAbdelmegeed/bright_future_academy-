@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bright Future Language Center</title>
+    <meta name="description" content="Learn English, German and French with expert instructors in Cairo, Egypt." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">🌟</span>Bright Future
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#courses" data-i18n="nav_courses">Courses</a></li>
+            <li><a href="#testimonials" data-i18n="nav_reviews">Reviews</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="lang-toggle">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ar">ع</button>
+            </div>
+            <ul class="nav-links" style="margin:0">
+                <li><a href="#contact" class="nav-cta" data-i18n="nav_enroll">Enroll Now</a></li>
+            </ul>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+    </nav>
+
+    <div class="mobile-drawer" id="drawer">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#courses" data-i18n="nav_courses">Courses</a>
+        <a href="#testimonials" data-i18n="nav_reviews">Reviews</a>
+        <a href="#contact" data-i18n="nav_enroll">Enroll Now</a>
+        <div class="lang-toggle" style="margin-top:16px">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="ar">ع</button>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="hero-content">
+            <div class="hero-badge"><span class="dot"></span><span data-i18n="badge">Language Learning — Reimagined</span></div>
+            <h1 class="hero-title">
+                <span data-i18n="hero_title1">Learn Languages</span><br>
+                <span class="grad" data-i18n="hero_title2">With Confidence</span>
+            </h1>
+            <p class="hero-sub" data-i18n="hero_sub">Join hundreds of students learning English, German and French through practical courses designed for real-life communication.</p>
+            <div class="hero-btns">
+                <a href="#courses" class="btn-prim" data-i18n="btn_explore">Explore Courses</a>
+                <a href="#about" class="btn-sec" data-i18n="btn_learn">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-n" data-target="500">0</div>
+                    <div class="stat-l" data-i18n="stat_students">Students</div>
+                </div>
+                <div class="stat-div"></div>
+                <div class="stat">
+                    <div class="stat-n" data-target="20">0</div>
+                    <div class="stat-l" data-i18n="stat_courses">Courses</div>
+                </div>
+                <div class="stat-div"></div>
+                <div class="stat">
+                    <div class="stat-n" data-target="10">0</div>
+                    <div class="stat-l" data-i18n="stat_trainers">Expert Trainers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about-grid">
+            <div class="about-text reveal-l">
+                <p class="eyebrow" data-i18n="eyebrow_about">Why Choose Us</p>
+                <h2 class="sec-title" data-i18n="about_title">A Smarter Way<br>to Learn a Language</h2>
+                <p data-i18n="about_p">We provide interactive online and offline language courses taught by experienced instructors. Our goal is to help students build confidence and communicate effectively in the real world.</p>
+                <div class="feats">
+                    <div class="feat">
+                        <div class="feat-ic ic-b">🎯</div>
+                        <div class="feat-txt">
+                            <h4 data-i18n="f1_title">Practical Focus</h4>
+                            <p data-i18n="f1_p">Lessons built around real-life situations — work, travel, and everyday conversation.</p>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-ic ic-p">👨‍🏫</div>
+                        <div class="feat-txt">
+                            <h4 data-i18n="f2_title">Expert Instructors</h4>
+                            <p data-i18n="f2_p">Certified teachers with years of experience helping students reach fluency.</p>
+                        </div>
+                    </div>
+                    <div class="feat">
+                        <div class="feat-ic ic-t">🌐</div>
+                        <div class="feat-txt">
+                            <h4 data-i18n="f3_title">Flexible Learning</h4>
+                            <p data-i18n="f3_p">Attend online or in-person — your schedule, your pace, your progress.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-vis reveal-r">
+                <div class="about-card">
+                    <div class="big">500+</div>
+                    <p data-i18n="card_sub">Students have graduated from our programs and are now communicating confidently in their target language.</p>
+                </div>
+                <div class="float-chip chip-1" data-i18n="chip1">🏆 Top-Rated Center</div>
+                <div class="float-chip chip-2" data-i18n="chip2">📍 Cairo, Egypt</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="courses" id="courses">
+        <div class="sec-header reveal">
+            <p class="eyebrow" data-i18n="eyebrow_courses">Our Programs</p>
+            <h2 class="sec-title" data-i18n="courses_title">Choose Your Language</h2>
+            <p data-i18n="courses_sub">Three carefully structured programs to take you from beginner to confident speaker.</p>
+        </div>
+        <div class="courses-grid">
+            <a href="#contact" class="c-card reveal">
+                <span class="c-flag">🇬🇧</span>
+                <h3 data-i18n="en_name">English Course</h3>
+                <p data-i18n="en_desc">Improve speaking, listening and business communication skills. From beginner to advanced — designed for modern professional life.</p>
+                <div class="c-foot"><span class="c-level" data-i18n="en_level">All Levels</span><span class="c-arrow">→</span></div>
+            </a>
+            <a href="#contact" class="c-card reveal">
+                <span class="c-flag">🇩🇪</span>
+                <h3 data-i18n="de_name">German Course</h3>
+                <p data-i18n="de_desc">Learn German from beginner to intermediate levels with a structured curriculum that makes the language feel natural.</p>
+                <div class="c-foot"><span class="c-level" data-i18n="de_level">A1 – B2</span><span class="c-arrow">→</span></div>
+            </a>
+            <a href="#contact" class="c-card reveal">
+                <span class="c-flag">🇫🇷</span>
+                <h3 data-i18n="fr_name">French Course</h3>
+                <p data-i18n="fr_desc">Master French conversation and grammar fundamentals. Build vocabulary and confidence to speak fluently in any setting.</p>
+                <div class="c-foot"><span class="c-level" data-i18n="fr_level">Beginner – Inter.</span><span class="c-arrow">→</span></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+        <div class="sec-header reveal">
+            <p class="eyebrow" data-i18n="eyebrow_testi">Student Stories</p>
+            <h2 class="sec-title" data-i18n="testi_title">What Our Students Say</h2>
+            <p data-i18n="testi_sub">Real results from real people who committed to learning with Bright Future.</p>
+        </div>
+        <div class="testi-grid">
+            <div class="t-card reveal">
+                <div class="quote-icon">"</div>
+                <div class="stars">★★★★★</div>
+                <blockquote data-i18n="t1_quote">The English course helped me get a better job opportunity. I never thought I'd be presenting in English within six months, but here I am.</blockquote>
+                <div class="reviewer">
+                    <div class="av av-b">S</div>
+                    <div class="rev-info">
+                        <h4 data-i18n="t1_name">Sarah Mohamed</h4><span data-i18n="t1_role">English Course Graduate</span></div>
+                </div>
+            </div>
+            <div class="t-card reveal">
+                <div class="quote-icon">"</div>
+                <div class="stars">★★★★★</div>
+                <blockquote data-i18n="t2_quote">Professional instructors and very practical lessons. The way they structure the material makes everything feel manageable — even German grammar!</blockquote>
+                <div class="reviewer">
+                    <div class="av av-p">A</div>
+                    <div class="rev-info">
+                        <h4 data-i18n="t2_name">Ahmed Khaled</h4><span data-i18n="t2_role">German Course Student</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info reveal-l">
+                <p class="eyebrow" data-i18n="eyebrow_contact">Get in Touch</p>
+                <h2 class="sec-title" data-i18n="contact_title">Start Your Journey Today</h2>
+                <p data-i18n="contact_sub">Have questions or ready to enroll? Reach out and our team will guide you to the right course.</p>
+                <div class="c-details">
+                    <a class="c-item" href="mailto:info@brightfuture.com">
+                        <div class="c-item-ic">✉️</div>
+                        <div class="c-item-txt"><span data-i18n="email_label">Email us</span><strong>info@brightfuture.com</strong></div>
+                    </a>
+                    <a class="c-item" href="tel:+201001234567">
+                        <div class="c-item-ic">📞</div>
+                        <div class="c-item-txt"><span data-i18n="phone_label">Call us</span><strong>+20 100 123 4567</strong></div>
+                    </a>
+                    <div class="c-item">
+                        <div class="c-item-ic">📍</div>
+                        <div class="c-item-txt"><span data-i18n="addr_label">Find us</span><strong>Cairo, Egypt — القاهرة، مصر</strong></div>
+                    </div>
+                </div>
+            </div>
+            <div class="c-form reveal-r">
+                <h3 data-i18n="form_title">Send us a Message</h3>
+                <div class="fg"><label data-i18n="f_name">Full Name</label><input type="text" id="f-name" data-i18n="f_name_ph" placeholder="Your name" /></div>
+                <div class="fg"><label data-i18n="f_email">Email Address</label><input type="email" id="f-email" data-i18n="f_email_ph" placeholder="you@example.com" /></div>
+                <div class="fg">
+                    <label data-i18n="f_course">Interested Course</label>
+                    <select id="f-course">
+          <option value="" data-i18n="f_course_ph">Select a course…</option>
+          <option data-i18n="en_name">English Course</option>
+          <option data-i18n="de_name">German Course</option>
+          <option data-i18n="fr_name">French Course</option>
+        </select>
+                </div>
+                <div class="fg"><label data-i18n="f_msg">Message</label><textarea id="f-msg" data-i18n="f_msg_ph" placeholder="Tell us about yourself…"></textarea></div>
+                <button class="submit-btn" id="form-submit" data-i18n="f_submit">Send Message →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="ft-top">
+            <div class="ft-brand">
+                <a href="#home" class="logo"><span class="logo-icon">🌟</span>Bright Future</a>
+                <p data-i18n="ft_desc">Helping students across Egypt communicate with confidence — one language at a time.</p>
+            </div>
+            <div class="ft-col">
+                <h4 data-i18n="ft_nav">Navigate</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="ft_home">Home</a></li>
+                    <li><a href="#about" data-i18n="ft_about">About</a></li>
+                    <li><a href="#courses" data-i18n="ft_courses">Courses</a></li>
+                    <li><a href="#contact" data-i18n="nav_enroll">Enroll Now</a></li>
+                </ul>
+            </div>
+            <div class="ft-col">
+                <h4 data-i18n="ft_programs">Programs</h4>
+                <ul>
+                    <li><a href="#courses" data-i18n="en_name">English</a></li>
+                    <li><a href="#courses" data-i18n="de_name">German</a></li>
+                    <li><a href="#courses" data-i18n="fr_name">French</a></li>
+                </ul>
+            </div>
+            <div class="ft-col">
+                <h4 data-i18n="ft_contact">Contact</h4>
+                <ul>
+                    <li><a href="mailto:info@brightfuture.com">info@brightfuture.com</a></li>
+                    <li><a href="tel:+201001234567">+20 100 123 4567</a></li>
+                    <li><a href="#contact">Cairo, Egypt</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="ft-bottom">
+            <p data-i18n="ft_copyright">© 2025 Bright Future Language Center. All rights reserved.</p>
+            <a href="https://mabdelmegeeeport.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="ft_made">Developed by M.Abdelmegeed</a>
+        </div>
+    </footer>
+
+    <button id="back-top" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast"></div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
